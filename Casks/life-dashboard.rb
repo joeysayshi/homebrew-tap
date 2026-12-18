@@ -1,6 +1,6 @@
 cask "life-dashboard" do
-  version "1.0-beta"
-  sha256 "5828edad3632b61bf9d87a4f83f5aa51b005fa888eb75a960360dbffc82cdecb"
+  version "1.0.1-beta"
+  sha256 "e747f3a6c75a5ba1936b765ab1bfcae0f900d9de9b209a30ac58f0ce987eb666"
 
   url "https://github.com/joeysayshi/life-dashboard-app/releases/download/v#{version}/Life-Dashboard-mac.zip"
   name "Life Dashboard"
