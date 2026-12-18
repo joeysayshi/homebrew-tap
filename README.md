@@ -1,6 +1,8 @@
 # Joey's Homebrew tap
 
 ```sh
+brew tap joeysayshi/tap
+brew trust joeysayshi/tap   # Homebrew 7 asks you to trust a tap first
 brew install --cask joeysayshi/tap/life-dashboard
 ```
 

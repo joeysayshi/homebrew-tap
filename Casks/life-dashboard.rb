@@ -8,7 +8,7 @@ cask "life-dashboard" do
   homepage "https://github.com/joeysayshi/life-dashboard-app"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Life Dashboard.app"
 
